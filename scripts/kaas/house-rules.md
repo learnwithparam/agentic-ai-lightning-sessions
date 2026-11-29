@@ -192,6 +192,21 @@ The set is a floor. The rest of this rule is model-judged: resolve the name in t
 
 ---
 
+## Rule 13: Text on drawings and teaching pages
+
+- **D1. Tool in brackets.** When the course builds a tool, name the job first and the tool in brackets: "Keyword search (BM25)", "Sign-in service (Keycloak)", "Permission rule (OpenFGA)". Titles never have brackets.
+- **D2. Brackets hold a name, never an explanation.** Bracket text is a tool or term with a glossary entry. "Webhook (web address for notices)" is wrong.
+- **D3. No code names on a drawing.** No `search_labels`, `hcp-medinfo-chat-turn`, "LangGraph node" or "Eval of 15 cases". Say what the part does.
+- **D4. Roles, not invented people or companies.** Doctor, approver, viewer, company A, the heart drug. Real products keep their names. A seeded value the reader types or sees on screen goes in backticks, bold or quotes: sign in as the approver (`ravi@bramble.example`).
+- **D5. Arrows say what moves, once.** "reads mail", "reads files" and "reads bills", never "API call" three times. No two arrows in one module share a label.
+- **D6. Say the meaning outright.** "Near matches are a trap." becomes "A near match can point to a different dose, so match only the same question at first."
+- **D7. Review every box, arrow and zone,** not only the titles.
+- **D8. One name per concept.** One case says "agent" all the way through, never "agent" in one place and "bot" or "desk" in another.
+
+The canvas gate checks D1, D2, D3, D5 and D8. Course repos check D4 with `checkSeededNames`. D6 and D7 are review rules.
+
+---
+
 ## Enforcement
 
 These rules are checked by each skill's scoring rubric. Violating any rule costs points. Feedback memory files are the override layer and always win over these base rules.
