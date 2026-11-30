@@ -6,6 +6,10 @@ MCP gateway, which lists only that employee's tools and logs every call, refused
 reaches Done only when the travel system holds a ticket that lands in time and Priya and the client were
 both sent its flight number.
 
+<!-- canvas -->
+![Split one job across three agents.](docs/images/canvas/split-one-job-across-three-agents.svg)
+<!-- /canvas -->
+
 **Before:** one agent holds every tool, fare approval included. Only its judgment stands between Priya
 and a £690 business seat it approves itself, over the £400 cap. **After:** each employee holds only its
 own tools, and the travel system refuses any AI approver. When the solo agent does book that seat and

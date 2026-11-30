@@ -6,6 +6,10 @@ with the CFO, and the client's Q3 store review as a PDF. Claude Code files the i
 one note per file, with every fact quoted word for word from its source. Then a researcher on KaaS Consulting's
 board answers her client's questions from the brain, over MCP, and cites each fact it uses.
 
+<!-- canvas -->
+![Build a brain that quotes its sources.](docs/images/canvas/build-a-brain-that-quotes-its-sources.svg)
+<!-- /canvas -->
+
 **Before:** the same model with no brain says it has no access to Hannah's client work, and asks what
 the project is. **After:** the pilot question and the payback question are Done, each answer resting on
 a quote the brain checked, and the 2027 IT budget question waits for Hannah, because no note holds it.

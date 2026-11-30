@@ -4,6 +4,10 @@ AI employees that work KaaS's GitHub issues and engineers' questions on one boar
 customer waits for a signed-in support approver, no AI employee can approve one, and a card reaches
 Done only when GitHub shows the reply. The board shows what every outcome cost, failed runs included.
 
+<!-- canvas -->
+![Build the board one part at a time.](docs/images/canvas/build-the-board-one-part-at-a-time.svg)
+<!-- /canvas -->
+
 **Before:** an agent says "I replied to the customer on GH#412. All done." and nobody checks; the issue
 has no reply (`make naive`). **After:** that card stays in Backlog with GitHub's reason, and the one that
 reaches Done carries the comment GitHub shows and who approved it.
