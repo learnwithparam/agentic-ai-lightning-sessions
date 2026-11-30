@@ -7,6 +7,10 @@ manual and books one repair with its procedure and a priority. Ingrid Halvorsen,
 owns the shift's AI budget. The metric is repair orders per alert, which must be one, and every cent
 the crew spent accounted for, killed runs included.
 
+<!-- canvas -->
+![Make every run safe to kill.](docs/images/canvas/make-every-run-safe-to-kill.svg)
+<!-- /canvas -->
+
 **Before:** the worker is killed mid-run by a deploy. Its trace was to be posted when the run finished,
 so Langfuse holds nothing of it; nobody knows what that run spent, and a naive retry books the
 compressor's repair twice (`make naive` shows it, offline). **After:** every span reaches Langfuse as it

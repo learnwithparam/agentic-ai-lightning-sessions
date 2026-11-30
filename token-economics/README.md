@@ -6,6 +6,10 @@ quote's total. The claims system files it only when the total is the one printed
 claim reads its next document only while it stays inside its budget of $0.003. Only Nina Kowalski, the
 adjuster, can raise a claim's budget.
 
+<!-- canvas -->
+![Add a ledger then pull three levers.](docs/images/canvas/add-a-ledger-then-pull-three-levers.svg)
+<!-- /canvas -->
+
 **Before:** every call starts with a timestamp above the desk's long policy, photos go at high detail
 and the model reasons at its default effort. The two small claims file; a car hire firm's hail claim,
 eight photos and no quote, hits its budget five photos in and waits for Nina. **After:** three levers,

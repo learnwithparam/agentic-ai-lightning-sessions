@@ -7,6 +7,10 @@ runs in shadow. Marta Berg, the operations director, owns one policy file that s
 alone, who signs above that, and what each may spend on AI in a month. The metric is every write to a
 hotel's systems with exactly one decision behind it, and a month's page she can read in a minute.
 
+<!-- canvas -->
+![Put one gate before every write.](docs/images/canvas/put-one-gate-before-every-write.svg)
+<!-- /canvas -->
+
 **Before:** each agent's limits live in its prompt. A model that reads the prompt loosely drops a price
 under the floor, orders from a supplier nobody approved, or gives a housekeeper eight hours' rest, and
 nobody can say afterwards who allowed it (`make naive` shows it, offline). **After:** a gate reads the

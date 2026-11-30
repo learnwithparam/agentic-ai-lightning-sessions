@@ -7,6 +7,10 @@ not cover. Dr. Amara Okafor, the medical information lead, has labelled what eac
 inquiries should have got. The metric is cases passed on a test set built from the desk's own runs, and
 one failure no pass rate buys back: a side effect answered instead of sent to safety.
 
+<!-- canvas -->
+![Turn real runs into a gate.](docs/images/canvas/turn-real-runs-into-a-gate.svg)
+<!-- /canvas -->
+
 **Before:** someone wants to swap the desk to another model with a tidier, shorter prompt, and the only
 check is reading a few answers by hand. **After:** last week's real runs come back out of Langfuse as a
 test set, each joined to Amara's label. Code checks score the route, the citations and every number;
