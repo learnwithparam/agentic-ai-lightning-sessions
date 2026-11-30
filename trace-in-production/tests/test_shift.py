@@ -189,11 +189,12 @@ def test_only_ingrid_can_continue_the_shift(tmp_path, monkeypatch, people):
 
             await sign_in(client, "Ingrid Halvorsen", "ingrid-passphrase")
             await press(client)
+            # The pause card is Done before the alerts it left have run, so wait for those too.
             for _ in range(200):
-                if Board.open(tmp_path / "board.json").card(run.PAUSE_CARD).column == "Done":
+                board_now = Board.open(tmp_path / "board.json")
+                if all(board_now.card(card).column == "Done" for card in [run.PAUSE_CARD, *run.ALERT_IDS]):
                     break
                 await asyncio.sleep(0.05)
-            await asyncio.sleep(0.3)
             await press(client)
 
     asyncio.run(scenario())
