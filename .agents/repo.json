@@ -25,7 +25,6 @@
       ".github/**"
     ],
     "ignore": [
-      "factory/**",
       "README.md",
       "AGENTS.md",
       "CLAUDE.md",
