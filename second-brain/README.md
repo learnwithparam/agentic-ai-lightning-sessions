@@ -7,7 +7,7 @@ one note per file, with every fact quoted word for word from its source. Then a 
 board answers her client's questions from the brain, over MCP, and cites each fact it uses.
 
 <!-- canvas -->
-![Build a brain that quotes its sources.](docs/images/canvas/build-a-brain-that-quotes-its-sources.svg)
+![Follow one budget question to an answer.](docs/images/canvas/follow-one-budget-question-to-an-answer.svg)
 <!-- /canvas -->
 
 **Before:** the same model with no brain says it has no access to Hannah's client work, and asks what
